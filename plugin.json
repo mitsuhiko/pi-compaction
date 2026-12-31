@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "mitsuhiko.compaction",
+	"version": "0.1.0",
+	"title": "Cache-aware compaction",
+	"description": "Compacts a large idle conversation right before its prompt cache expires, when the model's prices say it pays off, and summarizes from the warm cache (the summary request appended to the cached prompt) instead of sending the whole conversation again."
+}
